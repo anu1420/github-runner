@@ -1,7 +1,0 @@
-jobs:
-  my-job:
-    runs-on: self-hosted
-
-    steps:
-      - name: Welcome
-        run: echo "Hello from EC2"
